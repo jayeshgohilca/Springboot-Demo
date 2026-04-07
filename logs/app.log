@@ -1,0 +1,80 @@
+2025-04-30 11:00:20 [Test worker] INFO  org.springframework.test.context.support.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.demo.DemoApplicationTests]: DemoApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-04-30 11:00:21 [Test worker] INFO  org.springframework.boot.test.context.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.demo.DemoApplication for test class com.example.demo.DemoApplicationTests
+2025-04-30 11:00:21 [Test worker] INFO  com.example.demo.DemoApplicationTests - Starting DemoApplicationTests using Java 17.0.4.1 with PID 22380 (started by 17324 in C:\data\development\projects\demo)
+2025-04-30 11:00:21 [Test worker] INFO  com.example.demo.DemoApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2025-04-30 11:00:27 [Test worker] INFO  org.springframework.boot.actuate.endpoint.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2025-04-30 11:00:27 [Test worker] INFO  com.example.demo.DemoApplicationTests - Started DemoApplicationTests in 5.936 seconds (process running for 12.365)
+2025-04-30 11:13:18 [restartedMain] INFO  com.example.demo.DemoApplication - Starting DemoApplication using Java 17.0.4.1 with PID 15252 (C:\data\development\projects\demo\build\classes\java\main started by 17324 in C:\data\development\projects\demo)
+2025-04-30 11:13:18 [restartedMain] INFO  com.example.demo.DemoApplication - No active profile set, falling back to 1 default profile: "default"
+2025-04-30 11:13:18 [restartedMain] INFO  org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-04-30 11:13:18 [restartedMain] INFO  org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-04-30 11:13:19 [restartedMain] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8081 (http)
+2025-04-30 11:13:19 [restartedMain] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+2025-04-30 11:13:19 [restartedMain] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-04-30 11:13:19 [restartedMain] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.39]
+2025-04-30 11:13:19 [restartedMain] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-04-30 11:13:19 [restartedMain] INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1413 ms
+2025-04-30 11:13:20 [restartedMain] INFO  org.springframework.boot.devtools.autoconfigure.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2025-04-30 11:13:20 [restartedMain] INFO  org.springframework.boot.actuate.endpoint.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2025-04-30 11:13:20 [restartedMain] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+2025-04-30 11:13:20 [restartedMain] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
+2025-04-30 11:13:20 [restartedMain] INFO  com.example.demo.DemoApplication - Started DemoApplication in 2.666 seconds (process running for 3.497)
+2025-04-30 11:13:34 [http-nio-8081-exec-1] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-04-30 11:13:34 [http-nio-8081-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-04-30 11:13:34 [http-nio-8081-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-04-30 11:13:38 [http-nio-8081-exec-3] INFO  com.example.demo.controllers.DemoController - Inside DemoController
+2025-04-30 11:17:14 [Test worker] INFO  org.springframework.test.context.support.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.demo.DemoApplicationTests]: DemoApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-04-30 11:17:14 [Test worker] INFO  org.springframework.boot.test.context.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.demo.DemoApplication for test class com.example.demo.DemoApplicationTests
+2025-04-30 11:17:15 [Test worker] INFO  com.example.demo.DemoApplicationTests - Starting DemoApplicationTests using Java 17.0.4.1 with PID 28748 (started by 17324 in C:\data\development\projects\demo)
+2025-04-30 11:17:15 [Test worker] INFO  com.example.demo.DemoApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2025-04-30 11:17:18 [Test worker] INFO  org.springframework.boot.actuate.endpoint.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2025-04-30 11:17:18 [Test worker] INFO  com.example.demo.DemoApplicationTests - Started DemoApplicationTests in 3.141 seconds (process running for 5.128)
+2025-04-30 11:17:34 [restartedMain] INFO  com.example.demo.DemoApplication - Starting DemoApplication using Java 17.0.4.1 with PID 29920 (C:\data\development\projects\demo\build\classes\java\main started by 17324 in C:\data\development\projects\demo)
+2025-04-30 11:17:34 [restartedMain] INFO  com.example.demo.DemoApplication - No active profile set, falling back to 1 default profile: "default"
+2025-04-30 11:17:34 [restartedMain] INFO  org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-04-30 11:17:34 [restartedMain] INFO  org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-04-30 11:17:36 [restartedMain] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8081 (http)
+2025-04-30 11:17:36 [restartedMain] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+2025-04-30 11:17:36 [restartedMain] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-04-30 11:17:36 [restartedMain] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.39]
+2025-04-30 11:17:36 [restartedMain] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-04-30 11:17:36 [restartedMain] INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1345 ms
+2025-04-30 11:17:37 [restartedMain] INFO  org.springframework.boot.devtools.autoconfigure.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2025-04-30 11:17:37 [restartedMain] INFO  org.springframework.boot.actuate.endpoint.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2025-04-30 11:17:37 [restartedMain] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+2025-04-30 11:17:37 [restartedMain] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
+2025-04-30 11:17:37 [restartedMain] INFO  com.example.demo.DemoApplication - Started DemoApplication in 2.592 seconds (process running for 3.476)
+2025-04-30 11:17:45 [http-nio-8081-exec-1] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-04-30 11:17:45 [http-nio-8081-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-04-30 11:17:45 [http-nio-8081-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-04-30 11:17:45 [http-nio-8081-exec-1] INFO  com.example.demo.controllers.DemoController - Inside DemoController
+2025-04-30 11:20:09 [Test worker] INFO  org.springframework.test.context.support.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.demo.DemoApplicationTests]: DemoApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-04-30 11:20:09 [Test worker] INFO  org.springframework.boot.test.context.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.demo.DemoApplication for test class com.example.demo.DemoApplicationTests
+2025-04-30 11:20:10 [Test worker] INFO  com.example.demo.DemoApplicationTests - Starting DemoApplicationTests using Java 17.0.4.1 with PID 19412 (started by 17324 in C:\data\development\projects\demo)
+2025-04-30 11:20:10 [Test worker] INFO  com.example.demo.DemoApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2025-04-30 11:20:12 [Test worker] INFO  org.springframework.boot.actuate.endpoint.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2025-04-30 11:20:12 [Test worker] INFO  com.example.demo.DemoApplicationTests - Started DemoApplicationTests in 3.194 seconds (process running for 5.196)
+2025-04-30 11:20:23 [restartedMain] INFO  com.example.demo.DemoApplication - Starting DemoApplication using Java 17.0.4.1 with PID 11128 (C:\data\development\projects\demo\build\classes\java\main started by 17324 in C:\data\development\projects\demo)
+2025-04-30 11:20:23 [restartedMain] INFO  com.example.demo.DemoApplication - No active profile set, falling back to 1 default profile: "default"
+2025-04-30 11:20:23 [restartedMain] INFO  org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-04-30 11:20:23 [restartedMain] INFO  org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-04-30 11:20:24 [restartedMain] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8081 (http)
+2025-04-30 11:20:24 [restartedMain] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+2025-04-30 11:20:24 [restartedMain] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-04-30 11:20:24 [restartedMain] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.39]
+2025-04-30 11:20:25 [restartedMain] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-04-30 11:20:25 [restartedMain] INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1305 ms
+2025-04-30 11:20:25 [restartedMain] INFO  org.springframework.boot.devtools.autoconfigure.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2025-04-30 11:20:25 [restartedMain] INFO  org.springframework.boot.actuate.endpoint.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2025-04-30 11:20:25 [restartedMain] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+2025-04-30 11:20:25 [restartedMain] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
+2025-04-30 11:20:25 [restartedMain] INFO  com.example.demo.DemoApplication - Started DemoApplication in 2.52 seconds (process running for 3.458)
+2025-04-30 11:20:37 [http-nio-8081-exec-1] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-04-30 11:20:37 [http-nio-8081-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-04-30 11:20:37 [http-nio-8081-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-04-30 11:20:37 [http-nio-8081-exec-1] INFO  com.example.demo.controllers.DemoController - Inside DemoController
+2025-04-30 11:20:38 [pool-2-thread-4] INFO  com.example.demo.helpers.ExcelUtility - Inside Excel Utility writeResponseOneToExcel - 4
+2025-04-30 11:20:38 [pool-2-thread-2] INFO  com.example.demo.helpers.ExcelUtility - Inside Excel Utility writeResponseOneToExcel - 2
+2025-04-30 11:20:38 [pool-2-thread-1] INFO  com.example.demo.helpers.ExcelUtility - Inside Excel Utility writeResponseOneToExcel - 1
+2025-04-30 11:20:38 [pool-2-thread-3] INFO  com.example.demo.helpers.ExcelUtility - Inside Excel Utility writeResponseOneToExcel - 3
+2025-04-30 11:20:38 [pool-2-thread-5] INFO  com.example.demo.helpers.ExcelUtility - Inside Excel Utility writeResponseOneToExcel - 5
